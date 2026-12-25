@@ -22,6 +22,7 @@ resources:
           default: ${var.schema}
 
 
+
       tasks:
         - task_key: customer_360
           notebook_task:
