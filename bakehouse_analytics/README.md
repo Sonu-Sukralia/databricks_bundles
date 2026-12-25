@@ -8,7 +8,7 @@ To deploy and manage this bundle, follow these steps:
 
 ### 1. Deployment
 
-- Click the **deployment rocket** 🚀 in the left sidebar to open the **Deployments** panel, then click **Deploy**.s
+- Click the **deployment rocket** 🚀 in the left sidebar to open the **Deployments** panel, then click **Deploy**.
 
 ### 2. Running Jobs & Pipelines
 
@@ -17,7 +17,7 @@ To deploy and manage this bundle, follow these steps:
 ### 3. Managing Resources
 
 - Use the **Add** dropdown to add resources to the bundle.
-- Click **Schedule** on a notebook within the bundle to create a **job definition** that schedules the notebook.
+- Click **Schedule** on a notebook within the bundle to create a **job definition** that schedules the notebooks.
 
 ## Documentation
 
